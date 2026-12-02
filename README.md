@@ -39,7 +39,7 @@ The driver must be rebuilt and reinstalled manually after every kernel update. T
 **1. Download the project and enter its folder:**
 
 ```bash
-[git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git](https://github.com/felipedavevavitor-collab/AIC8800D80-Auto-Installer-for-Arch-Linux)
+[git clone https://github.com/felipedavevavitor-collab/AIC8800D80-Auto-Installer-for-Arch-Linux]
 cd aic8800
 ```
 
